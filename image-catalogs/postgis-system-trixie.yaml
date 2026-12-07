@@ -6,17 +6,17 @@ metadata:
     images.cnpg.io/family: postgis
     images.cnpg.io/type: system
     images.cnpg.io/os: trixie
-    images.cnpg.io/date: '20261130'
+    images.cnpg.io/date: '20261207'
     images.cnpg.io/publisher: cnpg.io
 spec:
   images:
   - major: 15
-    image: ghcr.io/cloudnative-pg/postgis:15.20-3.7.0-202611301011-system-trixie@sha256:cae702c77af085f4bae01207057986daa585ef0d5464adf430afd0483ce70ae2
+    image: ghcr.io/cloudnative-pg/postgis:15.20-3.7.0-202612071010-system-trixie@sha256:69d03a47dd0bcb32e1ab6016b058db26625f6341402e8f9e8710a5cde360ba65
   - major: 16
-    image: ghcr.io/cloudnative-pg/postgis:16.16-3.7.0-202611301011-system-trixie@sha256:4b9c2cfa070d568e9d1d642897753d7bb6a91f9ed41d6365d0bebaad2c92a59d
+    image: ghcr.io/cloudnative-pg/postgis:16.16-3.7.0-202612071010-system-trixie@sha256:fb88c6924c5a9bb484abaa08f3c8068b4d89ee64e5a428f33625942ce85768bb
   - major: 17
-    image: ghcr.io/cloudnative-pg/postgis:17.12-3.7.0-202611301011-system-trixie@sha256:3fa3f43748f3f5616dec40ba6755cf49aa7d837664443df43e5c24df186f817a
+    image: ghcr.io/cloudnative-pg/postgis:17.12-3.7.0-202612071010-system-trixie@sha256:899793a57a13cb21395dbc5f65c6267fe05a4d9d154dcf37b0ec44b49035ed64
   - major: 18
-    image: ghcr.io/cloudnative-pg/postgis:18.7-3.7.0-202611301011-system-trixie@sha256:09c8f6c9b90caec490d0c7c26140f62890748fdaebd9f341db298e00966be16e
+    image: ghcr.io/cloudnative-pg/postgis:18.7-3.7.0-202612071010-system-trixie@sha256:bf1a4fb54c131814d37dfe21f4bb1ca42654f1a3b964576ef6a7d97bbd9bb62a
   - major: 19
-    image: ghcr.io/cloudnative-pg/postgis:19.0-3.7.0-202611301011-system-trixie@sha256:f9ecb84e66ab1b1592be34e8a2f061011e411f5c5bc3b61830ecfd5708ae42e6
+    image: ghcr.io/cloudnative-pg/postgis:19.0-3.7.0-202612071010-system-trixie@sha256:b0c72d0051890ade196e3f259015db5469b9453cf8b02343957b0245fe74d5bf
