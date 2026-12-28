@@ -6,17 +6,17 @@ metadata:
     images.cnpg.io/family: postgis
     images.cnpg.io/type: standard
     images.cnpg.io/os: bookworm
-    images.cnpg.io/date: '20261221'
+    images.cnpg.io/date: '20261228'
     images.cnpg.io/publisher: cnpg.io
 spec:
   images:
   - major: 15
-    image: ghcr.io/cloudnative-pg/postgis:15.20-3.7.0-202612211009-standard-bookworm@sha256:6d9d16c4ec3f1abe1b2567f07aa2d157fc9fc7cbda084852a2511a46441c3508
+    image: ghcr.io/cloudnative-pg/postgis:15.20-3.7.1-202612281009-standard-bookworm@sha256:847eb268c7e45f9606388e9727efff611e9257eedf0eb5a1589f7c53f67b4eae
   - major: 16
-    image: ghcr.io/cloudnative-pg/postgis:16.16-3.7.0-202612211009-standard-bookworm@sha256:5ba1e79a50caaaafe0f5581944f4ed3ea2e0bf58727ab14139e70f561a011208
+    image: ghcr.io/cloudnative-pg/postgis:16.16-3.7.1-202612281009-standard-bookworm@sha256:a61837cda5f5f18dc15b6610432d68021806768d1d9d1f9a9de13b429d779d7c
   - major: 17
-    image: ghcr.io/cloudnative-pg/postgis:17.12-3.7.0-202612211009-standard-bookworm@sha256:43c577b96286abea45beb651f474b9f8a50d3e01fbddbbac5e581b4b9f9456c7
+    image: ghcr.io/cloudnative-pg/postgis:17.12-3.7.1-202612281009-standard-bookworm@sha256:e1405d5179c90498cb228ea508785b2360a9b02169ca58813595a7f2af832e48
   - major: 18
-    image: ghcr.io/cloudnative-pg/postgis:18.7-3.7.0-202612211009-standard-bookworm@sha256:d4d417d8937bcb8f06e467b48d9b7284eb430ea3a62891480fb0d5fa5ff15961
+    image: ghcr.io/cloudnative-pg/postgis:18.7-3.7.1-202612281009-standard-bookworm@sha256:00e5f23c5d53cc788ac9efc26a6829c1bdaaf222f7cee9ae8ddb2a29c37405f8
   - major: 19
-    image: ghcr.io/cloudnative-pg/postgis:19.0-3.7.0-202612211009-standard-bookworm@sha256:ae3f1d095307823a634928a3eebf87b85c924dbbf6ec37aae9d1000509f0fbca
+    image: ghcr.io/cloudnative-pg/postgis:19.0-3.7.1-202612281009-standard-bookworm@sha256:a0147d641d7330da0c04eadc09bb35be8efed2d099f0599a23b4f2e2149260ba
